@@ -19,6 +19,4 @@ Actualmente estoy trabajando en Pear Solutions y busco colaborar en páginas Web
 ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
 
 ---
-[![](https://visitcount.itsvg.in/api?id=ypmanrique2&icon=2&color=3)](https://visitcount.itsvg.in)
-
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+[![](https://visitcount.itsvg.in/api?id=ypmanrique2&icon=2&color=3)](https://www.linkedin.com/in/yadin-paulo-manrique-marquez-18753910/)
